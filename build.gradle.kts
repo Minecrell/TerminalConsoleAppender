@@ -27,12 +27,12 @@ repositories {
 }
 
 dependencies {
-    api("org.apache.logging.log4j:log4j-core:2.14.1")
-    annotationProcessor("org.apache.logging.log4j:log4j-core:2.14.1")
+    api("org.apache.logging.log4j:log4j-core:2.17.1")
+    annotationProcessor("org.apache.logging.log4j:log4j-core:2.17.1")
 
-    api("org.jline:jline-reader:3.20.0")
+    api("org.jline:jline-reader:3.30.6")
 
-    compileOnly("org.checkerframework:checker-qual:3.17.0")
+    compileOnly("org.checkerframework:checker-qual:3.51.1")
 
     testImplementation("org.junit.jupiter:junit-jupiter-api:5.7.2")
     testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.7.2")
